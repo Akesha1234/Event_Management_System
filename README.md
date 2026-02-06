@@ -11,7 +11,7 @@
 
 ### 1. Clone the repository
 
-git link - https://github.com/Akesha1234/Event-Management-System.git
+git link - https://github.com/Akesha1234/laravel-event-management.git
 
 
 ### 2. Install dependencies
