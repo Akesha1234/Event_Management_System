@@ -9,26 +9,21 @@
 
 ## Setup Instructions
 
-### 1. Clone the repository
-
-git link - https://github.com/Akesha1234/laravel-event-management.git
-
-
-### 2. Install dependencies
+### 1. Install dependencies
 
 composer install
 
-### 3. Create environment file
+### 2. Create environment file
 
 cp .env.example .env
 
 
-### 4. Generate application key
+### 3. Generate application key
 
 php artisan key:generate
 
 
-### 5. Database Configuration
+### 4. Database Configuration
 
 Open .env file and update:
 
@@ -37,17 +32,17 @@ DB_USERNAME=root
 DB_PASSWORD=
 
 
-### 6. Run Migrations
+### 5. Run Migrations
 
 php artisan migrate
 
 
-### 7. Seed Database
+### 6. Seed Database
 
 php artisan db:seed
 
 
-### 8. Start Application
+### 7. Start Application
 
 php artisan serve
 
